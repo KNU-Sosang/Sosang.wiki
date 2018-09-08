@@ -2,4 +2,4 @@
 * Download Linux Download Assistant
 * sudo chown -R $USER:$USER Unity-2018.2.6f1
 * ./Unity-2018.2.6f1
-* Continue Download&Install
+* Continue...
