@@ -3,9 +3,9 @@
 ```
 sudo chown -R $USER:$USER UnitySetup-2018.2.6f1
 ./Unity-2018.2.6f1
-...
+```
 위에거가 안되면
-...
+```
 chmod +x UnitySetup-2018.2.6f1
 ```
 * 로그인 후 질문 답변
